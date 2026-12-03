@@ -6,7 +6,7 @@ license = "Apache-2.0"
 dependencies = [
     "fastapi>=0.165.0",
     "pylabrobot>=0.2.2,<1",  # 1.0 deprecates the front-end/backend API the bindings use
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [project.scripts]
