@@ -9,14 +9,15 @@ Development and build tools, the CI's uv setup action, the adapter's minimum Fas
 | Tool                    | Previous version | New version   |
 | ----------------------- | ---------------- | ------------- |
 | astral-sh/setup-uv (CI) | 10.3.3           | 10.4.2        |
-| FastAPI (adapter)       | 0.162.0          | 0.165.2       |
-| Gradle wrapper          | 9.8.2            | 9.9.3         |
-| httpx2 (adapter)        | 2.16.0           | 2.18.0        |
+| FastAPI (adapter)       | 0.162.0          | 0.168.0       |
+| Gradle wrapper          | 9.8.2            | 9.9.4         |
+| httpx2 (adapter)        | 2.16.0           | 2.18.1        |
 | Nextflow Gradle plugin  | 1.0.0-beta.16    | 1.0.0-beta.17 |
 | OpenTelemetry API       | 1.45.1           | 1.45.2        |
 | pytest                  | 9.1.1            | 9.2.0         |
-| uv_build (adapter)      | 0.13.5           | 0.13.13       |
-| Uvicorn (adapter)       | 0.54.0           | 0.55.0        |
+| pytest-xdist (adapter)  | 3.8.0            | 3.9.0         |
+| uv_build (adapter)      | 0.13.5           | 0.13.15       |
+| Uvicorn (adapter)       | 0.54.0           | 0.56.0        |
 
 ## [0.1.0] - 2026-10-30
 
